@@ -1,63 +1,60 @@
 # Timmothy Jones
 
-I'm a full-stack and AI systems engineer. I build complete software systems — from the screens people use, through backend services and databases, to testing, deployment and AI features.
+I’m a full-stack and AI systems engineer in Dallas–Fort Worth. I build the whole product: the customer experience, business rules, backend, data, testing, deployment and the controls around AI.
 
-My focus is building software that is reliable, understandable and safe to operate.
+The strongest proof of my work is not a tutorial project. It is the software I own and operate for real businesses.
 
-## What I build
+## Products and businesses I own
 
-I work across the full stack:
+### [ClaimGuard](https://sitesbynu.com/work/claimguard)
 
-- React and Next.js interfaces
-- TypeScript and Python backends
-- PostgreSQL and SQL
-- APIs and business logic
-- Automated testing and CI/CD
-- AI retrieval and evaluation systems
-- Engineering guardrails and architecture checks
+A live freight-claims recovery and document-workflow product. I built the customer intake, evidence handling, document generation, staff console and the AI-assisted review flows. AI can extract and draft, but people confirm the facts and decide what gets sent.
 
-I like owning the whole path from an idea to a working system.
+**What this demonstrates:** turning a complicated service into a usable product, protecting customer documents, keeping AI behind review boundaries and operating a production application over time.
 
-## How I approach AI
+### [J Kiss LLC](https://www.jkissllc.com) + Operion
 
-I don't treat model output as automatically correct.
+J Kiss is my Dallas–Fort Worth box-truck service business. Operion is the operations system I built to run it: estimates, booking and deposits, dispatch, customer updates, crew workflows, payments and reporting.
 
-I build checks around AI so the system can verify results, limit what the model can access, handle failures and stop unsafe changes before they reach users.
+The photo-estimate feature uses AI to describe what it sees. A separate rules-based pricing system decides whether a price is safe to show. When confidence is not good enough, the job goes to a person instead of presenting a guess as a quote.
 
-That includes:
+**What this demonstrates:** building software around a real operating business, handling money and scheduling, designing for retries and failures, and using AI without giving it control of business decisions.
 
-- retrieval and RAG
-- evaluation
-- guardrails
-- least-privilege access
-- deterministic testing
-- CI gates
-- failure handling
+### [Sites by Nu](https://sitesbynu.com)
 
-## Selected engineering work
+My web and business-systems studio. The public site includes project case studies, a guided website planner, inquiries and booking. Behind it is the private workspace I use for leads, clients, invoices, reports and first-party analytics.
 
-### [Safe RAG Reference](https://github.com/ratchetnu/safe-rag-reference)
+**What this demonstrates:** owning the full path from discovery and design through development, launch and ongoing support.
 
-A reference retrieval system that combines semantic and keyword search, tenant isolation, validated citations and deterministic safety evaluation.
+The production repositories stay private because they contain customer workflows, internal operating details and security-sensitive architecture. I can demonstrate the live products and walk through the engineering decisions. The public repositories below provide clean, reviewable code without exposing customer or business data.
 
-**Shows:** RAG, PostgreSQL/pgvector, hybrid retrieval, evaluation and AI guardrails.
-
-### [AI Engineering Golden Path](https://github.com/ratchetnu/ai-engineering-golden-path)
-
-A reference delivery workflow showing how AI-assisted code is checked before it can be merged or released.
-
-**Shows:** CI/CD, architecture rules, secret checks, testing, change controls and human review.
+## Public engineering work
 
 ### [Full-Stack Service Platform](https://github.com/ratchetnu/fullstack-service-platform)
 
-A complete booking and operations application built from the user interface through the backend and database.
+A complete booking and operations application with a customer flow, staff workspace, PostgreSQL transactions, concurrency controls, browser tests and CI.
 
-**Shows:** Next.js, TypeScript, PostgreSQL, transactions, concurrency controls, testing and CI.
+### [Safe RAG Reference](https://github.com/ratchetnu/safe-rag-reference)
 
-## Technologies
+A retrieval system with hybrid search, tenant isolation, validated citations, prompt-injection defenses and deterministic safety evaluation. The repository clearly separates the real implementation from its offline model stand-ins.
 
-TypeScript · JavaScript · React · Next.js · Python · PostgreSQL · pgvector · SQL · GitHub Actions · Docker · Playwright · Vitest
+### [AI Engineering Golden Path](https://github.com/ratchetnu/ai-engineering-golden-path)
 
-## Portfolio
+A working example of how I review AI-assisted code: architecture checks, tests, dependency policy, secret scanning, human approval and release-readiness evidence.
 
-I also design and build websites and business systems for small businesses at [Sites by Nu](https://sitesbynu.com).
+## How I work
+
+- I start with the business problem and work backward into the software.
+- I build across the interface, server, data and deployment instead of treating them as separate handoffs.
+- I use AI coding agents heavily, but I own the requirements, architecture, review and production decisions.
+- I verify behavior with tests, real user flows and deployment checks—not just whether the code compiles.
+- I label what is live, staged, experimental or proposed, and I keep synthetic measurements separate from production results.
+
+## Core tools
+
+TypeScript · JavaScript · React · Next.js · Python · PostgreSQL · SQL · Redis · Supabase · Neon · GitHub Actions · Docker · Playwright · Vitest · Vercel
+
+## Contact and portfolio
+
+- Portfolio: [sitesbynu.com](https://sitesbynu.com)
+- GitHub: [github.com/ratchetnu](https://github.com/ratchetnu)
