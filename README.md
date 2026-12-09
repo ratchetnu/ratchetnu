@@ -26,6 +26,14 @@ My web and business-systems studio. The public site includes project case studie
 
 **What this demonstrates:** owning the full path from discovery and design through development, launch and ongoing support.
 
+## Client systems
+
+### Maximum Tax Solutions client portal
+
+A secure client portal and staff back office for a tax-preparation firm, deployed on AWS serverless: CloudFront with AWS WAF, API Gateway, Lambda, Aurora Serverless PostgreSQL, KMS-encrypted S3 with malware scanning on every upload, and Cognito with required MFA. All of the infrastructure is defined in Terraform, and the application ships as a Docker image. Client intake opens after the launch security review.
+
+**What this demonstrates:** designing for sensitive financial documents, infrastructure as code, and right-sizing cloud cost to a seasonal business.
+
 The production repositories stay private because they contain customer workflows, internal operating details and security-sensitive architecture. I can demonstrate the live products and walk through the engineering decisions. The public repositories below provide clean, reviewable code without exposing customer or business data.
 
 ## Public engineering work
@@ -52,7 +60,7 @@ A working example of how I review AI-assisted code: architecture checks, tests, 
 
 ## Core tools
 
-TypeScript · JavaScript · React · Next.js · Python · PostgreSQL · SQL · Redis · Supabase · Neon · GitHub Actions · Docker · Playwright · Vitest · Vercel
+TypeScript · JavaScript · React · Next.js · Python · PostgreSQL · SQL · Redis · Supabase · Neon · GitHub Actions · Docker · AWS · Terraform · Playwright · Vitest · Vercel
 
 ## Contact and portfolio
 
